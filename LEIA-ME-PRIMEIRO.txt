@@ -1,0 +1,18 @@
+JARVIS ANDROID — ARQUIVOS ORGANIZADOS
+
+Este ZIP contém o projeto Android na raiz da pasta JARVIS_Android.
+
+IMPORTANTE:
+- A versão atual é um protótipo: voz para texto, resposta falada e comandos básicos.
+- Ainda não tem uma IA online conectada.
+- O workflow de compilação está em .github/workflows/android.yml.
+- O horário usa o fuso configurado no próprio celular.
+
+PARA COMPILAR NO GITHUB:
+1. Envie TODO o CONTEÚDO da pasta JARVIS_Android para a raiz do repositório (não envie a pasta externa como subpasta).
+2. No GitHub, abra Actions.
+3. Escolha "Construir JARVIS Android" e toque em Run workflow (ou faça um commit).
+4. Quando terminar com sucesso, abra a execução e baixe o artefato JARVIS-APK.
+5. Extraia o ZIP do artefato e instale o APK no celular.
+
+Não coloque chaves secretas dentro do aplicativo ou do repositório.
